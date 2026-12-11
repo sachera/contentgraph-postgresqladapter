@@ -23,7 +23,7 @@ adapter.
 | | |
 |---|---|
 | PHP | 8.4+ (CI covers 8.4 and 8.5) |
-| Neos | 9.2 — `neos/contentrepository-core` `~9.2` |
+| Neos | 9.2 or 9.3 — `neos/contentrepository-core` `^9.2.0-beta3` |
 | PostgreSQL | a [currently supported release](https://www.postgresql.org/support/versioning/); CI runs `postgres:18.3` |
 | Doctrine | `doctrine/dbal ^3.1.4`, `doctrine/migrations` |
 
@@ -121,7 +121,7 @@ reference if anything drifts.
 
 ### 1. Get a Neos distribution as the Flow root
 
-Clone `neos/neos-development-distribution` on the `9.2` branch and point `FLOW_PATH_ROOT` at
+Clone `neos/neos-development-distribution` on the `9.2` branch (or `9.3`) and point `FLOW_PATH_ROOT` at
 it.
 
 ```bash

@@ -28,6 +28,12 @@ jobs:
             neos-version: "9.2"
 
           - php-version: "8.4"
+            neos-version: "9.3"
+
+          - php-version: "8.5"
+            neos-version: "9.3"
+
+          - php-version: "8.4"
             neos-version: "9.2"
             # wip, also test Neos.Neos projections alongside
             include-neos-neos-content-repository-preset: true
