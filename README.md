@@ -139,7 +139,7 @@ cd $FLOW_PATH_ROOT
 composer config --no-plugins allow-plugins.neos/composer-plugin true
 composer config repositories.package '{ "type": "path", "url": "../contentgraph-postgresqladapter", "options": { "symlink": false } }'
 composer require --no-update --no-interaction neos/contentgraph-postgresqladapter:@dev
-composer require --dev --no-update --no-interaction phpstan/phpstan:^1.10
+composer require --dev --no-update --no-interaction phpstan/phpstan:^2.4
 
 rm -rf composer.lock
 composer install --no-interaction --no-progress --prefer-dist

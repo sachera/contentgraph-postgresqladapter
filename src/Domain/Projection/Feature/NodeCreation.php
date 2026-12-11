@@ -387,7 +387,7 @@ if (is_null($parentNode)) {
                                 $nodeAnchorPoint,
                                 $referencesByProperty->referenceName,
                                 $position,
-                                $reference->properties !== null && $reference->properties->count() > 0
+                                $reference->properties->count() > 0
                                     ? $reference->properties
                                     : null,
                                 $reference->targetNodeAggregateId

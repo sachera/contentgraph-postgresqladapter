@@ -254,10 +254,6 @@ final class NodeFactory
         ksort($occupiedDimensionSpacePoints);
         ksort($coveredDimensionSpacePoints);
 
-        if ($nodesByOccupiedDimensionSpacePoint === []) {
-            throw new \RuntimeException(sprintf('Node aggregate "%s" has no nodes or coverage, which should never happen.', $nodeAggregateId->value), 1740000010);
-        }
-
         return NodeAggregate::create(
             $this->contentRepositoryId,
             $workspaceName,
